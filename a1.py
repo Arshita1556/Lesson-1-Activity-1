@@ -1,31 +1,33 @@
-# 1) Store values in `a`, `b`, and `c`.
-a=10
-b=12
-c=0
-
-# 2) Check an AND condition using `a and b and c`:
-#    - This becomes True only if all three values are treated as True.
-#    - If the condition is True, print the “all true” message.
-#    - Otherwise, print the “at least one false” message.
-if a and b and c:
-    print("all the numbers have boolian value as true")
+temperature=int(input("enter todays temperature"))
+if temperature < 20:
+    outfit="jacket"
+    print ("it is cold today")
 else:
-    print("at least one value has boolian number as false")
-# 3) Re-assign (change) new values to `a`, `b`, and `c` for the next checks.
-a=10
-b=-10
-c=0
-# 4) Check an OR condition: `a > 0 or b > 0`
-#    - If at least one of them is greater than 0, print the “either is greater than 0” message.
-#    - Otherwise, print the “no number is greater than 0” message.
-if a > 0 or b > 0:
-    print("either of the number is greater than zero")
+    outfit="t-shirt"
+    print("it is warm today")
+is_raining=input ("is it raining today yes or no")
+if is_raining =="yes":
+    print("bring an umbrella")
+wind_speed=int(input("enter the wind speed in kilometer per hour"))
+if wind_speed >30:
+    needs_windbreaker="yes"
+    print("it is windy today")
 else:
-    print("no number is greater than zero")
-# 5) Check another OR condition: `b > 0 or c > 0`
-#    - If at least one of them is greater than 0, print the “either is greater than 0” message.
-#    - Otherwise, print the “no number is greater than 0” message.
-if b > 0 or c > 0:
-    print ("either of the number is greater than zero")
+    needs_windbreaker="no"
+    print("it is calm today")
+has_puddles=input("are there puddles on the ground yes or no")
+if has_puddles=="yes":
+    shoes="boots"
+    print("ground is wet")
 else:
-    print("no number is greater than zero")
+    shoes="sneakers"
+    print("the ground is dry")
+print("")
+print("weather check complete")
+print("===WEATHER OUTFIT PICKER===")
+print("temperature",temperature)
+print("outfit chosen",outfit)
+print("raining",is_raining)
+print("shoes chosen",shoes)
+print("windbreaker needed",needs_windbreaker)
+print("=====================================================================")
