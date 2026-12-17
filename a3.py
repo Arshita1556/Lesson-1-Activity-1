@@ -1,17 +1,34 @@
 # 1) Take an integer input from the user and store it in `num`.
 #    Also copy the same value into `t` for digit counting.
-
+numb=int (input("enter the number"))
 # 2) Initialize `numLen = 0` to count the number of digits.
-
+numLen=0 
+t=numb
 # 3) Count the digits using a loop:
 #    a) Repeat while `t > 0`
 #    b) Increase `numLen` by 1 each time
 #    c) Remove the last digit of `t` using `t = int(t/10)`
-
+while t > 0:
+    numLen= numLen+1
+    t=int (t/10)
 # 4) Check if the number has at least 4 digits:
 #    If `numLen >= 4`, continue to find the middle digits.
 #    Otherwise, print: "It's not a 4 or more than 4-digit number!"
-
+if numLen >= 4:
+    numLen=int(numLen/2)
+    check=0
+    while numb > 0:
+        rem=numb%10
+        if check == numLen:
+            midOne=rem
+        elif check == numLen-1:
+            midTwo=rem
+            check=check+1
+    prod=midOne * midTwo
+    print ("product of mid digets is = ", prod)
+else:
+    print ("its not a four or more than four diget number")
+            
 # 5) If the number has 4 or more digits:
 #    a) Set `numLen = int(numLen/2)` to locate the middle positions
 #    b) Initialize `chk = 0` to track the digit index while extracting digits
