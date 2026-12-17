@@ -1,10 +1,17 @@
 # 1) Take two integer inputs from the user and store them in `lower` and `upper`.
 #    (These represent the starting and ending range.)
-
+lower=int (input("enter a lower range"))
 # 2) Print a message showing the range: from `lower` to `upper`.
-
+upper=int (input("enter a upper range"))
+print("prime numbers between",lower,"and",upper,"are")
 # 3) Use a loop to check every number `num` from `lower` to `upper` (inclusive).
-
+for numb in range (lower ,upper+1):
+    if numb > 1:
+        for i in range (2,numb):
+            if numb % i == 0:
+                break
+        else:
+            print (numb)
 # 4) For each `num`, first check if it is greater than 1.
 #    (Because prime numbers are always greater than 1.)
 
