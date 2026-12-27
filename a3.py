@@ -1,48 +1,27 @@
-# 1) Take an integer input from the user and store it in `num`.
-#    Also copy the same value into `t` for digit counting.
-numb=int (input("enter the number"))
-# 2) Initialize `numLen = 0` to count the number of digits.
-numLen=0 
-t=numb
-# 3) Count the digits using a loop:
-#    a) Repeat while `t > 0`
-#    b) Increase `numLen` by 1 each time
-#    c) Remove the last digit of `t` using `t = int(t/10)`
-while t > 0:
-    numLen= numLen+1
-    t=int (t/10)
-# 4) Check if the number has at least 4 digits:
-#    If `numLen >= 4`, continue to find the middle digits.
-#    Otherwise, print: "It's not a 4 or more than 4-digit number!"
-if numLen >= 4:
-    numLen=int(numLen/2)
-    check=0
-    while numb > 0:
-        rem=numb%10
-        if check == numLen:
-            midOne=rem
-        elif check == numLen-1:
-            midTwo=rem
-            check=check+1
-    prod=midOne * midTwo
-    print ("product of mid digets is = ", prod)
-else:
-    print ("its not a four or more than four diget number")
-            
-# 5) If the number has 4 or more digits:
-#    a) Set `numLen = int(numLen/2)` to locate the middle positions
-#    b) Initialize `chk = 0` to track the digit index while extracting digits
+# 1) Define a function `add(P, Q)` that returns the sum of two numbers (P + Q).
 
-# 6) Extract digits from right to left:
-#    a) Repeat while `num > 0`
-#    b) Get the last digit using `rem = num % 10`
-#    c) If `chk == numLen`, store this digit as `midOne`
-#    d) Else if `chk == (numLen - 1)`, store this digit as `midTwo`
-#    e) Remove the last digit using `num = int(num/10)`
-#    f) Increase `chk` by 1
+# 2) Define a function `subtract(P, Q)` that returns the difference of two numbers (P - Q).
 
-# 7) Multiply the two middle digits:
-#    `prod = midOne * midTwo`
+# 3) Define a function `multiply(P, Q)` that returns the product of two numbers (P * Q).
 
-# 8) Print the product in the required format:
-#    "Product of Mid digits (midOne * midTwo) = prod"
+# 4) Define a function `divide(P, Q)` that returns the division result of two numbers (P / Q).
+
+# 5) Display a menu to the user showing the available operations:
+#    a) Add
+#    b) Subtract
+#    c) Multiply
+#    d) Divide
+
+# 6) Take the user's choice as input and store it in `choice`.
+
+# 7) Take two integer inputs from the user:
+#    a) Store the first number in `num_1`
+#    b) Store the second number in `num_2`
+
+# 8) Use conditional statements to perform the chosen operation:
+#    a) If `choice` is 'a', call `add(num_1, num_2)` and print the result.
+#    b) Else if `choice` is 'b', call `subtract(num_1, num_2)` and print the result.
+#    c) Else if `choice` is 'c', call `multiply(num_1, num_2)` and print the result.
+#    d) Else if `choice` is 'd', call `divide(num_1, num_2)` and print the result.
+
+# 9) If the user enters anything other than a/b/c/d, print an invalid input message.
